@@ -1,0 +1,12 @@
+{
+  "id": "/",
+  "name": "협찬 일정 캘린더",
+  "short_name": "협찬 캘린더",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
